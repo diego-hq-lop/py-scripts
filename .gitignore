@@ -1,0 +1,10 @@
+# py-scripts (diego-hq-lop) local ignores
+__pycache__/
+.venv/
+*.pyc
+.cache/
+.direnv/
+build/
+*.swp
+coverage/
+Thumbs.db
